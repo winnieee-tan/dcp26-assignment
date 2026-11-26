@@ -168,5 +168,3 @@ The tools used in this project are:
 - SQLite
 - Matplotlib
 - Visual Studio Code
-
-The expense records were collected and entered by me. AI assistance was used for support with understanding and developing parts of the Python code. The data values were collected by me and were not AI-generated.
