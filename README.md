@@ -1,4 +1,4 @@
-# Student Expense Analysis — Data Centric Programming 2026
+# Student Expense Analysis 
 
 **Student:** Winnie Tan  
 **Student ID:** A00048023  
@@ -92,11 +92,3 @@ What would you like to do?
 * **Key Challenges**: Converting inconsistent currency strings containing symbols and commas into clean numeric floats for database ingestion.
 * **Skills Developed**: Writing parameterized SQL queries to prevent syntax errors, manipulating pandas DataFrames, and structuring user interfaces with input validation.
 * **Future Work**: Incorporating automated monthly budget alert thresholds and integrating live foreign exchange rate tracking between Malaysian Ringgit (MYR) and Euro (EUR).
-
----
-
-## TU Dublin Category 2 AI Compliance Declaration
-This coursework was completed under **TU Dublin Category 2 Guidelines (AI-Assisted Idea Generation and Structuring)**:
-* **Zero AI-Generated Data**: All 52 data records are authentic human-made transactions observed and recorded by Winnie Tan.
-* **Scope of AI Assistance**: Generative AI was used exclusively for brainstorming research questions and organizing documentation headings.
-* **Human Ownership**: All financial classifications, data cleaning, analysis findings, and reflections represent the author's own original work.
