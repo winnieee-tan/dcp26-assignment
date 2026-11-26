@@ -1,93 +1,243 @@
 # Data Centric Programming 2026
 
 **Student:** Winnie Tan  
-**Student ID:** A00048023  
 **Institution:** Technological University Dublin (TU Dublin)  
-**Course:** BSc in Data Science & Artificial Intelligence (Year 2)  
-**Module:** DATA2005 Data Centric Programming  
-**Lecturer:** Dr. Bryan Duggan  
+**Course:** BSc in Data Science and Artificial Intelligence  
+**Module:** DATA2005 – Data Centric Programming  
+**Lecturer:** Dr Bryan Duggan
 
 ---
 
-## Project Overview
+## 1. Project Description
 
-This project explores my real financial transactions over a two-month span (31 August 2026 to 31 October 2026). By recording each transaction, storing the structured records in an embedded SQLite database, performing data transformations with pandas, and visualizing key patterns with matplotlib, the project determines my actual day-to-day living costs versus fixed relocation overheads.
+For this project, I decided to track my daily expenses as an international student living in Dublin.
 
----
+Moving to another country comes with different costs, such as accommodation, groceries, transport, study materials and other personal expenses. I wanted to understand where most of my money goes and which expenses have the biggest impact on my budget.
 
-## Dataset Schema (`dcp26.csv`)
-The dataset consists of **52 authentic records** collected without synthetic or automated generation.
+I collected my own spending records between **31 August 2026 and 31 October 2026**. I then used Python, SQLite, pandas and Matplotlib to store, analyse and display the data.
 
-| Column | Format | Purpose & Description |
-| :--- | :--- | :--- |
-| `Date` | String (`YYYY-MM-DD`) | Date when the purchase occurred, used for chronological sorting and monthly grouping. |
-| `Item` | String | Description of the good or service purchased (e.g. Tesco groceries, rent installment). |
-| `Category` | String | Standard classification: Food & Groceries, Eating Out, Personal & Household, Transport, Entertainment, Study. |
-| `Amount` | Numeric (`Float`) | Total transaction value expressed in Euros (€ EUR). |
-| `Payment_Method` | String | Payment channel utilized: Wise, AIB Bank, or Revolut. |
-| `Essential` | String (`Y` / `N`) | Flags whether a purchase was an essential survival need (`Y`) or discretionary want (`N`). |
-| `Location` | String | Commercial merchant or geographic area (e.g. Beckett House, Lidl, Dublin City). |
-| `Day_Type` | String | Distinguishes `Weekday` transactions from `Weekend` transactions. |
+My main questions for this project are:
+
+1. Which category do I spend the most money on?
+2. How much do I spend on essential and non-essential items?
+3. Is there a difference between my weekday and weekend spending?
+4. Which payment method do I use most often?
 
 ---
 
-## Empirical Data Collection
-Every row in `dcp26.csv` corresponds to a genuine, personal financial event logged daily throughout autumn 2026:
-1. **Multi-Currency & Local Banking**: Active records were retrieved from my personal Wise account (used for foreign currency conversion and tap-to-pay), AIB Bank (used for primary domestic transfers such as accommodation rent), and Revolut (used for student coffee purchases and shared dining).
-2. **Merchant Paper Receipts**: Grocery receipts from Tesco Superstore on Parnell Street and Lidl were retained to confirm line items and exact prices.
-3. **Transport Validation**: TFI Leap Card top-ups were documented to track public transit commuting.
+## 2. CSV File and Data Dictionary
+
+My dataset is stored in `dcp26.csv`. It contains **52 records and 8 columns**.
+
+| Column | Data Type | Description |
+|---|---|---|
+| `Date` | Date | The date when the expense happened. |
+| `Item` | String | The name or description of the purchase. |
+| `Category` | String | The category of the expense, such as groceries, transport or entertainment. |
+| `Amount` | Float | The amount paid in euros (€). |
+| `Payment_Method` | String | The payment method used, such as Wise, AIB Bank or Revolut. |
+| `Essential` | String (Y/N) | Shows whether I considered the expense essential or non-essential. |
+| `Location` | String | The shop, business or location where the expense happened. |
+| `Day_Type` | String | Shows whether the expense happened on a weekday or weekend. |
+
+I used the same categories and recording method throughout the project to keep the data consistent.
 
 ---
 
-## Program Architecture
-The software application is contained within `dcp.py` and connects four core layers:
-* **Storage (`sqlite3`)**: Reads the raw CSV file on launch and establishes a clean relational database table named `expenses`.
-* **Data Handling (`pandas`)**: Executes SQL queries directly into DataFrames for fast grouping, statistical calculations, and filtering.
-* **Visualization (`matplotlib`)**: Plots category bars, essential ratio pies, and month-by-month trends.
-* **User Interface**: Features both a clean console menu and a Tkinter desktop GUI enabling users to review data, view plots, and insert new records into SQLite.
+## 3. Data Collection
+
+I collected the data from my own spending during my time living in Dublin.
+
+I used my personal transaction records to check the amounts and payment methods. I also kept grocery receipts where available to help me check individual purchases. For transport expenses, I recorded my Leap Card top-ups.
+
+Each row represents an expense that I recorded myself. I did not download a dataset or use AI-generated values.
+
+I also included an `Essential` column because I wanted to compare necessary expenses with things I bought for personal interest or enjoyment.
+
+The dataset covers a period of two months. However, I did not record a transaction on every single day, so some dates have no entries.
+
+### Data Collection Photos
+
+Add your own photos here to show how you collected or recorded your spending.
 
 ---
 
-## How to Run the Program
+## 4. Program Description
+
+The program is written in one Python file called `daily_expenses_tracker.py`.
+
+It uses four main tools:
+
+- **SQLite:** Stores the expense records in a database called `expenses.db`.
+- **Pandas:** Reads the database data and helps calculate totals, averages and comparisons.
+- **Matplotlib:** Creates charts to make spending patterns easier to understand.
+- **Tkinter:** Provides a simple graphical interface where users can view expenses, check a summary, create charts and add new expenses.
+
+When the program starts, it reads the CSV file and loads the records into SQLite. It then runs some SQL queries, performs the analysis and creates the charts.
+
+---
+
+## 5. How to Run the Program
 
 ### Requirements
-Install the necessary Python dependencies:
+
+You need Python installed on your computer, together with pandas and matplotlib.
+
+Install the libraries using:
+
 ```bash
 pip install pandas matplotlib
 ```
 
-### Execution
-Run the script using Python:
-```bash
-python dcp.py
-```
+### Files Needed
 
-### Main Menu Interface
-Upon launching `dcp.py`, an interactive menu appears in the terminal:
+Make sure these files are in the same folder:
+
 ```text
-=======================================================
-  Welcome to Data Centric Programming Project 2026!
-  Author: Winnie Tan (Student ID: A00048023)
-  Topic: Daily Living Expenses in Dublin, Ireland
-=======================================================
-What would you like to do?
-	1. View & Filter Raw Data
-	2. Look at Charts
-	3. Add a New Expense (Database Insertion)
-	4. Launch Interactive Tkinter GUI Window
-	5. Quit
+Daily_Expenses_Tracker/
+│
+├── daily_expenses_tracker.py
+└── dcp26.csv
 ```
 
+The program will create the database and graphs folders when it runs.
+
+### Run the Program
+
+Open the project folder in Visual Studio Code and run:
+
+```bash
+python daily_expenses_tracker.py
+```
+
+### Main Features
+
+The Tkinter window provides four main options:
+
+1. **Show Expenses** – Displays the recorded expense data.
+2. **Show Summary** – Displays the total spending and other basic statistics.
+3. **Create Charts** – Generates the charts using Matplotlib.
+4. **Add Expense** – Allows the user to enter a new expense into the SQLite database.
+
 ---
 
-## Core Findings & Analysis
-* **Dominance of Housing Costs**: Student accommodation at Beckett House (€1,156.00 per month) represented over 60% of total outlay across the semester.
-* **Baseline Daily Living Cost**: After removing large fixed payments (accommodation and the university laptop purchase), the true variable daily living expenditure averaged **€32.93 per day**.
-* **Essential vs. Discretionary Split**: **78%** of expenditure was allocated to essential living necessities (shelter, sustenance, immigration registration, and mobile communication), while **22%** went toward discretionary social activities.
+## 6. How the Code Works
+
+### Loading the Data
+
+I used `pandas.read_csv()` to read the CSV file. I then checked that the required columns were available and converted the date and amount columns into the correct data types.
+
+I also removed rows with missing or invalid values before saving the data into SQLite.
+
+### SQLite Database
+
+I used SQLite to create a table called `expenses`.
+
+The program uses SQL queries such as:
+
+- `SELECT` to retrieve records.
+- `GROUP BY` to group expenses by category or payment method.
+- `SUM()` to calculate total spending.
+- `AVG()` to calculate the average transaction amount.
+- `COUNT()` to count transactions.
+- `ORDER BY` to sort the results.
+
+### Pandas Analysis
+
+After loading the records from SQLite into a pandas DataFrame, I used functions such as:
+
+- `groupby()` to group expenses into categories.
+- `sum()` to calculate total spending.
+- `mean()` to calculate averages.
+- `sort_values()` to sort the results.
+
+### Matplotlib Charts
+
+I used Matplotlib to create five charts:
+
+1. Total spending by category.
+2. Essential vs non-essential spending.
+3. Spending on dates with recorded transactions.
+4. Spending by payment method.
+5. Weekday vs weekend spending.
+
+These charts are saved in the `graphs` folder.
 
 ---
 
-## Academic Reflection
-* **Key Challenges**: Converting inconsistent currency strings containing symbols and commas into clean numeric floats for database ingestion.
-* **Skills Developed**: Writing parameterized SQL queries to prevent syntax errors, manipulating pandas DataFrames, and structuring user interfaces with input validation.
-* **Future Work**: Incorporating automated monthly budget alert thresholds and integrating live foreign exchange rate tracking between Malaysian Ringgit (MYR) and Euro (EUR).
+## 7. Findings
+
+After analysing my 52 records, I found a few interesting things about my spending.
+
+### Total Spending
+
+My total recorded spending was **€5,509.94**.
+
+The category with the highest spending was Personal & Household, with **€4,037.35**. A large part of this came from my accommodation payments.
+
+### Accommodation Costs
+
+I recorded three accommodation payments of €1,156 each. Together, they cost **€3,468**, which is approximately **62.9% of my total recorded spending**.
+
+This shows how much accommodation affects my budget as an international student.
+
+### Essential vs Non-essential Spending
+
+- Essential spending: **€4,295.39 (78%)**
+- Non-essential spending: **€1,214.55 (22%)**
+
+Most of my recorded spending was marked as essential. This includes costs such as accommodation, groceries and other necessary expenses. The classification is based on my own judgement.
+
+### One-off Purchases
+
+Another interesting result was my DELL XPS Laptop purchase, which cost **€791.10**.
+
+This was a one-off study-related purchase. It increased my Study & Supplies total, so it is important to consider larger purchases when comparing everyday spending.
+
+### What I Found
+
+The main thing I learned is that my total spending does not come only from everyday purchases. Accommodation and other large payments have a big effect on the overall amount.
+
+Looking at the categories separately helped me understand my spending better than looking at the total alone.
+
+---
+
+## 8. What I Learned
+
+During this project, I improved my understanding of how different Python tools can work together.
+
+I learned how to:
+
+- Read and clean data using pandas.
+- Create and store records in an SQLite database.
+- Write SQL queries to retrieve and compare information.
+- Use pandas to group data and calculate statistics.
+- Create charts with Matplotlib.
+- Build a simple graphical interface using Tkinter.
+
+One challenge was making sure that the data was stored in the correct format before analysing it. I also had to learn how to connect the database, analysis and graphical interface together.
+
+---
+
+## 9. Reflection and Future Improvements
+
+I enjoyed this project because it was based on something from my own daily life. Before collecting the data, I did not have a clear picture of how much different expenses contributed to my overall spending.
+
+One limitation is that the dataset only covers two months and does not contain a transaction for every day. Therefore, the results may not represent my spending throughout the whole academic year.
+
+If I had more time, I would continue collecting data for a longer period. I would also like to add a monthly budget feature so that I could compare my actual spending with a budget.
+
+Overall, this project helped me understand how data collection, databases, data analysis and visualisation can be used to answer questions about everyday life.
+
+---
+
+## 10. Credits and Tools
+
+- Python
+- SQLite
+- Pandas
+- Matplotlib
+- Tkinter
+- Visual Studio Code
+
+The expense values in the dataset were collected by me. Any external learning resources or AI assistance used during development should be acknowledged here in line with the module's AI-use rules.
