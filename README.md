@@ -1,4 +1,4 @@
-# Student Expense Analysis 
+# Data Centric Programming 2026
 
 **Student:** Winnie Tan  
 **Student ID:** A00048023  
@@ -10,7 +10,6 @@
 ---
 
 ## Project Overview
-Moving to Dublin from Malaysia to pursue higher education presented an immediate personal challenge: managing living expenses in an unfamiliar, high-cost economic environment. 
 
 This project explores my real financial transactions over a two-month span (31 August 2026 to 31 October 2026). By recording each transaction, storing the structured records in an embedded SQLite database, performing data transformations with pandas, and visualizing key patterns with matplotlib, the project determines my actual day-to-day living costs versus fixed relocation overheads.
 
