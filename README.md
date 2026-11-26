@@ -1,4 +1,4 @@
-# Daily Expenses Tracker
+# Data Centric Programming 2026
 
 ## 1. Project Description
 
