@@ -18,10 +18,10 @@ I collected my own spending records between 31 August 2026 and 31 October 2026. 
 
 My main questions for this project are:
 
-1. Which category do I spend the most money on?
-2. How much do I spend on essential and non-essential items?
-3. Is there a difference between my weekday and weekend spending?
-4. Which payment method do I use most often?
+1. What is my total spending during the recorded period?
+2. Which expense category do I spend the most money on?
+3. How many expense records did I collect?
+4. What is my average spending per transaction?
 
 ## 2. CSV File and Data Dictionary
 
@@ -126,18 +126,17 @@ Add a screenshot of the chart created by your program.
 
 ## 7. Findings
 
-The total spending recorded in my dataset is **€5,509.94**.
+The total spending recorded in my dataset is €5,509.94, across 52 expense records.
 
-The largest category is **Personal & Household**, with **€4,037.35**. This category includes three accommodation payments of €1,156 each. Together, these payments make up about **62.9%** of the total recorded spending.
+The largest category is Personal & Household, with €4,037.35. This category includes three accommodation payments of €1,156 each. Together, these payments make up about 62.9% of the total recorded spending.
 
 The dataset also includes a laptop purchase of €791.10. These large payments have a noticeable effect on the overall total, so the total should not be treated as a normal daily living cost.
 
-I recorded expenses on 32 different dates. This means the dataset does not contain a transaction for every day in the period.
+The average transaction amount is approximately €105.96. This average is affected by larger payments such as accommodation and the laptop purchase.
 
-For essential and non-essential expenses:
+I recorded expenses on 32 different dates between 31 August and 31 October 2026. I did not record a transaction for every day during this period.
 
-- Essential expenses: **€4,295.39 (about 78%)**
-- Non-essential expenses: **€1,214.55 (about 22%)**
+From this project, I found that accommodation was the biggest part of my recorded expenses. This helped me understand how large fixed payments affect my overall spending.
 
 Wise was my most frequently used payment method, with 35 transactions.
 
