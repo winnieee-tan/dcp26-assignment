@@ -61,10 +61,10 @@ The dataset covers a period of two months. However, I did not record a transacti
 The following images show my data collection process.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/746dc833-88d7-4438-a804-b9f38269804b" width="24%" alt="Data collection evidence 1">
-  <img src="https://github.com/user-attachments/assets/b2605781-3584-420a-998f-ae0c78e12591" width="24%" alt="Data collection evidence 2">
-  <img src="https://github.com/user-attachments/assets/d10376b0-68fb-4b3c-909a-a87c10261326" width="24%" alt="Data collection evidence 3">
-  <img src="https://github.com/user-attachments/assets/81c8f82d-cb67-452b-a449-4ac1a100134a" width="24%" alt="Data collection evidence 4">
+  <img src="https://github.com/user-attachments/assets/746dc833-88d7-4438-a804-b9f38269804b" width="24%" alt="Wise online banking transaction evidence 1">
+  <img src="https://github.com/user-attachments/assets/b2605781-3584-420a-998f-ae0c78e12591" width="24%" alt="Wise online banking transaction evidence 2">
+  <img src="https://github.com/user-attachments/assets/bf37de0d-878c-417e-967b-3d719380a970" width="24%" alt="AIB online banking transaction evidence">
+  <img src="https://github.com/user-attachments/assets/81c8f82d-cb67-452b-a449-4ac1a100134a" width="24%" alt="Revolut online banking transaction evidence">
 </p>
 
 ---
@@ -150,38 +150,33 @@ The following screenshot shows the chart created by my program.
 
 After analysing my 52 expense records using SQL and Pandas, I was able to answer the four research questions.
 
-### Research Question 1: What is my total spending during the recorded period?
+### 1: What is my total spending during the recorded period?
 
 My total recorded spending between 31 August 2026 and 31 October 2026 was **€5,509.94**.
-
 This includes different types of expenses, such as accommodation, groceries, transport, personal purchases and other spending.
 
-### Research Question 2: Which expense category do I spend the most money on?
+### 2: Which expense category do I spend the most money on?
 
 The category with the highest spending is **Personal & Household**, with a total of **€4,037.35**.
-
 This category includes three accommodation payments of €1,156 each. Together, these payments make up about **62.9%** of my total recorded spending.
 
 The dataset also includes a laptop purchase of €791.10. These large payments have a noticeable effect on the overall spending, so the total should not be treated as a normal daily living cost.
 
-### Research Question 3: How many expense records did I collect?
+### 3: How many expense records did I collect?
 
 I collected **52 expense records** during the two-month period.
-
 I recorded expenses on 32 different dates between 31 August and 31 October 2026. I did not record a transaction for every day during this period.
 
-### Research Question 4: What is my average spending per transaction?
+### 4: What is my average spending per transaction?
 
 My average spending per transaction was approximately **€105.96**.
-
 This was calculated by dividing the total spending of €5,509.94 by the 52 recorded transactions.
 
 The average is affected by larger payments, particularly accommodation and the laptop purchase. Therefore, it does not necessarily represent the amount I normally spend on a typical daily purchase.
 
-### Additional Observations
+### Observations
 
 Wise was my most frequently used payment method, with 35 transactions.
-
 From this project, I found that accommodation was the biggest part of my recorded expenses. This helped me understand how large fixed payments affect my overall spending.
 
 Overall, these results helped me understand where most of my money goes and which expenses have the biggest impact on my budget as an international student living in Dublin.
@@ -191,9 +186,7 @@ Overall, these results helped me understand where most of my money goes and whic
 ## 8. What I Learned
 
 While working on this project, I practised reading CSV files with Pandas, storing records in SQLite, writing basic SQL queries and creating charts with Matplotlib.
-
 I also learned how to organise personal data and use different tools together in one Python program.
-
 One important thing I learned is that large one-off payments can affect the results. I need to consider this when analysing the data and explaining my findings.
 
 ---
@@ -201,9 +194,7 @@ One important thing I learned is that large one-off payments can affect the resu
 ## 9. Limitations and Future Improvements
 
 The dataset only contains expenses that I recorded. It does not include every day in the period, and some payments are much larger than normal daily purchases.
-
 The `Essential` column is also based on my own judgement, so another person might classify some expenses differently.
-
 In the future, I could record expenses more regularly and add more search options, such as filtering by date or payment method.
 
 ---
