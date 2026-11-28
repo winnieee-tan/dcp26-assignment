@@ -60,7 +60,10 @@ The dataset covers a period of two months. However, I did not record a transacti
 
 The following image shows my data collection process.
 
-![Data Collection](images/data_collection.jpg)
+<img width="1179" height="2437" alt="image" src="https://github.com/user-attachments/assets/746dc833-88d7-4438-a804-b9f38269804b" /> 
+<img width="1179" height="2433" alt="image" src="https://github.com/user-attachments/assets/b2605781-3584-420a-998f-ae0c78e12591" />
+<img width="1179" height="2556" alt="image" src="https://github.com/user-attachments/assets/d10376b0-68fb-4b3c-909a-a87c10261326" />
+<img width="1179" height="2418" alt="image" src="https://github.com/user-attachments/assets/81c8f82d-cb67-452b-a449-4ac1a100134a" />
 
 ---
 
