@@ -148,38 +148,16 @@ The following screenshot shows the chart created by my program.
 
 ## 7. Findings
 
-After analysing my 52 expense records using SQL and Pandas, I was able to answer the four research questions.
+The total spending recorded in my dataset is **€5,509.94**, across **52 expense records**.
 
-### 1: What is my total spending during the recorded period?
-
-My total recorded spending between 31 August 2026 and 31 October 2026 was **€5,509.94**.
-This includes different types of expenses, such as accommodation, groceries, transport, personal purchases and other spending.
-
-### 2: Which expense category do I spend the most money on?
-
-The category with the highest spending is **Personal & Household**, with a total of **€4,037.35**.
-This category includes three accommodation payments of €1,156 each. Together, these payments make up about **62.9%** of my total recorded spending.
-
-The dataset also includes a laptop purchase of €791.10. These large payments have a noticeable effect on the overall spending, so the total should not be treated as a normal daily living cost.
-
-### 3: How many expense records did I collect?
-
-I collected **52 expense records** during the two-month period.
+The largest category is **Personal & Household**, with **€4,037.35**. This category includes three accommodation payments of €1,156 each. Together, these payments make up about **62.9%** of the total recorded spending. 
+The dataset also includes a laptop purchase of €791.10. These large payments have a noticeable effect on the overall total, so the total should not be treated as a normal daily living cost.
+The average transaction amount is approximately **€105.96**. This average is affected by larger payments such as accommodation and the laptop purchase.
 I recorded expenses on 32 different dates between 31 August and 31 October 2026. I did not record a transaction for every day during this period.
 
-### 4: What is my average spending per transaction?
-
-My average spending per transaction was approximately **€105.96**.
-This was calculated by dividing the total spending of €5,509.94 by the 52 recorded transactions.
-
-The average is affected by larger payments, particularly accommodation and the laptop purchase. Therefore, it does not necessarily represent the amount I normally spend on a typical daily purchase.
-
-### Observations
-
-Wise was my most frequently used payment method, with 35 transactions.
 From this project, I found that accommodation was the biggest part of my recorded expenses. This helped me understand how large fixed payments affect my overall spending.
-
-Overall, these results helped me understand where most of my money goes and which expenses have the biggest impact on my budget as an international student living in Dublin.
+Wise was my most frequently used payment method, with 35 transactions.
+These results helped me understand which expenses took up the largest part of my recorded spending.
 
 ---
 
