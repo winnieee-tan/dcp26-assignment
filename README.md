@@ -92,7 +92,8 @@ The program uses a simple menu in the terminal. It has six options:
 
 The following screenshot shows the program running in the VS Code terminal.
 
-![Program Menu](images/program_menu.png)
+<img width="2456" height="1364" alt="Screenshot 2026-11-28 123227" src="https://github.com/user-attachments/assets/1d4b7575-595a-425c-877b-dee02652eb7b" />
+<img width="2444" height="1362" alt="Screenshot 2026-11-28 123307" src="https://github.com/user-attachments/assets/b9de3155-b29f-4834-8d21-317a77a8c08b" />
 
 ---
 
@@ -135,7 +136,7 @@ I also used Pandas to read and analyse the CSV data. Matplotlib was used to crea
 
 The following screenshot shows the chart created by my program.
 
-![Spending Chart](images/spending_chart.png)
+<img width="1260" height="1062" alt="Screenshot 2026-11-28 111241" src="https://github.com/user-attachments/assets/53bee3ef-b01b-461a-bbaa-9080bc678db2" />
 
 ---
 
