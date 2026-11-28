@@ -195,3 +195,14 @@ The tools used in this project are:
 - SQLite
 - Matplotlib
 - Visual Studio Code
+
+---
+
+## 11. AI Declaration (Category 2)
+
+This assignment adheres to TU Dublin Category 2 guidelines:
+
+- **Original Human Data**: All 52 expense records were collected and recorded by me based on my real living expenses in Dublin (Wise, AIB, Revolut, receipts, Leap card). No data was synthetic or AI-generated.
+- **AI-Assisted Idea Generation & Structuring**: AI assistance was used strictly for initial brainstorming of research questions and organizing document structure.
+- **Independent Implementation**: All code, SQL queries, data cleaning, analysis, and written reflections were completed, verified, and can be explained line-by-line by me.
+
