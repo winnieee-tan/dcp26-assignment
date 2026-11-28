@@ -61,10 +61,10 @@ The dataset covers a period of two months. However, I did not record a transacti
 The following images show my data collection process.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/746dc833-88d7-4438-a804-b9f38269804b" width="24%" alt="Wise online banking transaction evidence 1">
-  <img src="https://github.com/user-attachments/assets/b2605781-3584-420a-998f-ae0c78e12591" width="24%" alt="Wise online banking transaction evidence 2">
-  <img src="https://github.com/user-attachments/assets/bf37de0d-878c-417e-967b-3d719380a970" width="24%" alt="AIB online banking transaction evidence">
-  <img src="https://github.com/user-attachments/assets/81c8f82d-cb67-452b-a449-4ac1a100134a" width="24%" alt="Revolut online banking transaction evidence">
+  <img src="https://github.com/user-attachments/assets/746dc833-88d7-4438-a804-b9f38269804b" width="24%" alt="Data collection evidence 1">
+  <img src="https://github.com/user-attachments/assets/b2605781-3584-420a-998f-ae0c78e12591" width="24%" alt="Data collection evidence 2">
+  <img src="https://github.com/user-attachments/assets/bf37de0d-878c-417e-967b-3d719380a970" width="24%" alt="Data collection evidence 3">
+  <img src="https://github.com/user-attachments/assets/81c8f82d-cb67-452b-a449-4ac1a100134a" width="24%" alt="Data collection evidence 4">
 </p>
 
 ---
@@ -150,13 +150,18 @@ The following screenshot shows the chart created by my program.
 
 The total spending recorded in my dataset is **€5,509.94**, across **52 expense records**.
 
-The largest category is **Personal & Household**, with **€4,037.35**. This category includes three accommodation payments of €1,156 each. Together, these payments make up about **62.9%** of the total recorded spending. 
+The largest category is **Personal & Household**, with **€4,037.35**. This category includes three accommodation payments of €1,156 each. Together, these payments make up about **62.9%** of the total recorded spending.
+
 The dataset also includes a laptop purchase of €791.10. These large payments have a noticeable effect on the overall total, so the total should not be treated as a normal daily living cost.
+
 The average transaction amount is approximately **€105.96**. This average is affected by larger payments such as accommodation and the laptop purchase.
+
 I recorded expenses on 32 different dates between 31 August and 31 October 2026. I did not record a transaction for every day during this period.
 
 From this project, I found that accommodation was the biggest part of my recorded expenses. This helped me understand how large fixed payments affect my overall spending.
+
 Wise was my most frequently used payment method, with 35 transactions.
+
 These results helped me understand which expenses took up the largest part of my recorded spending.
 
 ---
@@ -164,7 +169,9 @@ These results helped me understand which expenses took up the largest part of my
 ## 8. What I Learned
 
 While working on this project, I practised reading CSV files with Pandas, storing records in SQLite, writing basic SQL queries and creating charts with Matplotlib.
+
 I also learned how to organise personal data and use different tools together in one Python program.
+
 One important thing I learned is that large one-off payments can affect the results. I need to consider this when analysing the data and explaining my findings.
 
 ---
@@ -172,7 +179,9 @@ One important thing I learned is that large one-off payments can affect the resu
 ## 9. Limitations and Future Improvements
 
 The dataset only contains expenses that I recorded. It does not include every day in the period, and some payments are much larger than normal daily purchases.
+
 The `Essential` column is also based on my own judgement, so another person might classify some expenses differently.
+
 In the future, I could record expenses more regularly and add more search options, such as filtering by date or payment method.
 
 ---
