@@ -58,12 +58,14 @@ The dataset covers a period of two months. However, I did not record a transacti
 
 ### Data Collection Evidence
 
-The following image shows my data collection process.
+The following images show my data collection process.
 
-<img width="1179" height="2437" alt="image" src="https://github.com/user-attachments/assets/746dc833-88d7-4438-a804-b9f38269804b" /> 
-<img width="1179" height="2433" alt="image" src="https://github.com/user-attachments/assets/b2605781-3584-420a-998f-ae0c78e12591" />
-<img width="1179" height="2556" alt="image" src="https://github.com/user-attachments/assets/d10376b0-68fb-4b3c-909a-a87c10261326" />
-<img width="1179" height="2418" alt="image" src="https://github.com/user-attachments/assets/81c8f82d-cb67-452b-a449-4ac1a100134a" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/746dc833-88d7-4438-a804-b9f38269804b" width="24%" alt="Data collection evidence 1">
+  <img src="https://github.com/user-attachments/assets/b2605781-3584-420a-998f-ae0c78e12591" width="24%" alt="Data collection evidence 2">
+  <img src="https://github.com/user-attachments/assets/d10376b0-68fb-4b3c-909a-a87c10261326" width="24%" alt="Data collection evidence 3">
+  <img src="https://github.com/user-attachments/assets/81c8f82d-cb67-452b-a449-4ac1a100134a" width="24%" alt="Data collection evidence 4">
+</p>
 
 ---
 
@@ -88,12 +90,14 @@ The program uses a simple menu in the terminal. It has six options:
 5. Add a new expense.
 6. Quit the program.
 
-### Program Screenshot
+### Program Screenshots
 
-The following screenshot shows the program running in the VS Code terminal.
+The following screenshots show the program running in the VS Code terminal.
 
-<img width="2456" height="1364" alt="Screenshot 2026-11-28 123227" src="https://github.com/user-attachments/assets/1d4b7575-595a-425c-877b-dee02652eb7b" />
-<img width="2444" height="1362" alt="Screenshot 2026-11-28 123307" src="https://github.com/user-attachments/assets/b9de3155-b29f-4834-8d21-317a77a8c08b" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1d4b7575-595a-425c-877b-dee02652eb7b" width="49%" alt="Program running in VS Code terminal - screenshot 1">
+  <img src="https://github.com/user-attachments/assets/b9de3155-b29f-4834-8d21-317a77a8c08b" width="49%" alt="Program running in VS Code terminal - screenshot 2">
+</p>
 
 ---
 
@@ -136,7 +140,9 @@ I also used Pandas to read and analyse the CSV data. Matplotlib was used to crea
 
 The following screenshot shows the chart created by my program.
 
-<img width="1260" height="1062" alt="Screenshot 2026-11-28 111241" src="https://github.com/user-attachments/assets/53bee3ef-b01b-461a-bbaa-9080bc678db2" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/53bee3ef-b01b-461a-bbaa-9080bc678db2" width="65%" alt="Daily expenses spending by category bar chart">
+</p>
 
 ---
 
