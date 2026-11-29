@@ -1,10 +1,10 @@
 # Daily Expenses Tracker
 
-**Student:** Winnie Tan  
-**Institution:** Technological University Dublin (TU Dublin)  
-**Course:** BSc in Data Science and Artificial Intelligence  
-**Module:** DATA2005 – Data Centric Programming  
-**Lecturer:** Dr Bryan Duggan
+> **Student:** Winnie Tan  
+> **Institution:** Technological University Dublin (TU Dublin)  
+> **Course:** BSc in Data Science and Artificial Intelligence  
+> **Module:** DATA2005 – Data Centric Programming  
+> **Lecturer:** Dr Bryan Duggan
 
 ---
 
