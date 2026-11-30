@@ -43,8 +43,7 @@ def view_data():
     conn.close()
 
     # Print the data in the terminal.
-    print(data.to_string(index=False))
-    # Omit dataframe's row index when printing to the terminal 
+    print(data.to_string(index=False)) # Omit dataframe's row index when printing to the terminal 
 
 
 # Search for expenses using a category.
@@ -59,7 +58,7 @@ def search_category():
     data = pd.read_sql_query(
         "SELECT * FROM expenses WHERE Category = ?",
         conn,
-        params=(category,)
+        params=(category,) #setting a params to the tuple
     )
 
     # Close the connection.
@@ -80,8 +79,7 @@ def show_summary():
     # Calculate the total amount and number of records using SQL.
     result = conn.execute(
         "SELECT COUNT(*), SUM(Amount), AVG(Amount) FROM expenses"
-    ).fetchone()
-    # Retrieves the next row and displays as tuple
+    ).fetchone() # Retrieves the next row and displays as tuple
 
     # Get the total spending for each category.
     categories = pd.read_sql_query(
@@ -126,8 +124,7 @@ def show_chart():
     plt.ylabel("Amount (€)")
 
     # Rotate the category names so they are easier to read.
-    plt.xticks(rotation=45, ha="right")
-    # Set the current tick locations
+    plt.xticks(rotation=45, ha="right") # Set the current tick locations
 
     # Adjust the layout and display the chart.
     plt.tight_layout()
