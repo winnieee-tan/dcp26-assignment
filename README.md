@@ -160,7 +160,9 @@ I recorded expenses on 32 different dates between 31 August and 31 October 2026.
 
 From this project, I found that accommodation was the biggest part of my recorded expenses. This helped me understand how large fixed payments affect my overall spending.
 
-Wise was my most frequently used payment method, with 35 transactions. These results helped me understand which expenses took up the largest part of my recorded spending.
+Wise was my most frequently used payment method, with 35 transactions. 
+
+These results helped me understand which expenses took up the largest part of my recorded spending.
 
 ---
 
