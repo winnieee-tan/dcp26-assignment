@@ -160,6 +160,30 @@ def show_essential_chart():
     plt.show()
 
 
+# Create a bar chart showing spending by payment method.
+def show_payment_chart():
+    conn = sqlite3.connect(DATABASE_FILE)
+
+    # Calculate the total spending for each payment method.
+    data = pd.read_sql_query(
+        "SELECT Payment_Method, SUM(Amount) AS Total "
+        "FROM expenses GROUP BY Payment_Method ORDER BY Total",
+        conn
+    )
+
+    conn.close()
+
+    # Draw the bar chart.
+    plt.bar(data["Payment_Method"], data["Total"])
+
+    plt.title("Total Spending by Payment Method")
+    plt.xlabel("Payment Method")
+    plt.ylabel("Amount (€)")
+
+    plt.tight_layout()
+    plt.show()
+
+
 # Add one new expense to the database.
 def add_expense():
     # Ask the user to enter the details.
@@ -207,18 +231,19 @@ def menu():
     # Load the CSV data before showing the menu.
     load_data()
 
-    # Keep showing the menu until the user chooses 6.
     choice = ""
 
-    while choice != "7":
+    # Keep showing the menu until the user chooses 8.
+    while choice != "8":
         print("\nDAILY EXPENSES TRACKER")
         print("1. View all expenses")
         print("2. Search by category")
         print("3. Show summary")
         print("4. Spending by category chart")
         print("5. Essential vs Non-Essential chart")
-        print("6. Add an expense")
-        print("7. Quit")
+        print("6. Spending by payment method chart")
+        print("7. Add an expense")
+        print("8. Quit")
 
         # Get the user's choice.
         choice = input("Choose an option: ")
@@ -235,11 +260,13 @@ def menu():
         elif choice == "5":
             show_essential_chart()
         elif choice == "6":
-            add_expense()
+            show_payment_chart()
         elif choice == "7":
+            add_expense()
+        elif choice == "8":
             print("Goodbye.")
         else:
-            print("Invalid option. Please choose from 1 to 7.")
+            print("Invalid option. Please choose from 1 to 8.")
 
 
 # Start the program when executed.
