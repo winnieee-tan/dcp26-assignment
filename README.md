@@ -136,12 +136,27 @@ I used SQL to work with the expense records. The queries are used to:
 
 I also used Pandas to read and analyse the CSV data. Matplotlib was used to create a bar chart to make the spending categories easier to compare.
 
-### Spending Chart
 
-The following screenshot shows the chart created by my program.
+## Visualisations
+
+### 1. Total Spending by Category
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/53bee3ef-b01b-461a-bbaa-9080bc678db2" width="65%" alt="Daily expenses spending by category bar chart">
+  <img
+    src="https://github.com/user-attachments/assets/53bee3ef-b01b-461a-bbaa-9080bc678db2"
+    width="75%"
+    alt="Bar chart showing total spending by category"
+  />
+</p>
+
+### 2. Essential vs Non-Essential Spending
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/9080e613-8a46-4d5b-93c4-893fb3ba6f1d"
+    width="75%"
+    alt="Pie chart comparing essential and non-essential spending"
+  />
 </p>
 
 ---
