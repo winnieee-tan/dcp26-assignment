@@ -101,7 +101,7 @@ def show_summary():
 
 
 # Create a bar chart showing spending in each category.
-def show_chart():
+def show_category_chart():
     # Connect to the database.
     conn = sqlite3.connect(DATABASE_FILE)
 
@@ -148,10 +148,10 @@ def show_essential_chart():
 
     # Draw the pie chart.
     plt.pie(
-        data["Total"],
-        labels=data["Essential"],
-        autopct="%1.1f%%",
-        startangle=90
+        data["Total"], # Provides the numerical values for the pie chart
+        labels=data["Essential"], # Displays the category names beside each slice of the pie chart.
+        autopct="%1.1f%%", # Displays the percentage on each slice.
+        startangle=90 # Rotates the pie chart so that the first slice starts at 90 degrees
     )
 
     # Add a title and display the chart.
@@ -256,7 +256,7 @@ def menu():
         elif choice == "3":
             show_summary()
         elif choice == "4":
-            show_chart()
+            show_category_chart()
         elif choice == "5":
             show_essential_chart()
         elif choice == "6":
