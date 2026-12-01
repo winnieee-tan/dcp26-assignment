@@ -68,7 +68,7 @@ def search_category():
     if data.empty:
         print("No expenses found in this category.")
     else:
-        print(data.to_string(index=False))
+        print(data.to_string(index=False)) # Omit dataframe's row index when printing to the terminal 
 
 
 # Show some basic information about the expenses.
@@ -97,7 +97,7 @@ def show_summary():
     print("Average transaction: €{:.2f}".format(result[2]))
 
     print("\nSpending by category:")
-    print(categories.to_string(index=False))
+    print(categories.to_string(index=False)) # Omit dataframe's row index when printing to the terminal 
 
 
 # Create a bar chart showing spending in each category.
@@ -127,6 +127,34 @@ def show_chart():
     plt.xticks(rotation=45, ha="right") # Set the current tick locations
 
     # Adjust the layout and display the chart.
+    plt.tight_layout()
+    plt.show()
+
+# Create a pie chart comparing essential and non-essential spending.
+def show_essential_chart():
+    # Connect to the database.
+    conn = sqlite3.connect(DATABASE_FILE)
+
+    # Get the total spending for each essential type.
+    data = pd.read_sql_query(
+        "SELECT Essential, SUM(Amount) AS Total "
+        "FROM expenses GROUP BY Essential",
+        conn
+    )
+
+    # Close the connection.
+    conn.close()
+
+    # Draw the pie chart.
+    plt.pie(
+        data["Total"],
+        labels=data["Essential"],
+        autopct="%1.1f%%",
+        startangle=90
+    )
+
+    # Add a title and display the chart.
+    plt.title("Essential vs Non-Essential Spending")
     plt.tight_layout()
     plt.show()
 
@@ -161,9 +189,9 @@ def add_expense():
     # Add the new expense as a row in the table.
     conn.execute(
         "INSERT INTO expenses "
-        "(Date, Item, Category, Amount, Payment_Method, Essential, Location, Day_Type) "
+        "(Date, Item, Category, Amount, Payment_Method, Essential, Location, Day_Type) " # SQL
         "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-        (date, item, category, amount, payment, essential, location, day_type)
+        (date, item, category, amount, payment, essential, location, day_type) # Python
     )
 
     # Save the change and close the connection.
@@ -181,14 +209,15 @@ def menu():
     # Keep showing the menu until the user chooses 6.
     choice = ""
 
-    while choice != "6":
+    while choice != "7":
         print("\nDAILY EXPENSES TRACKER")
         print("1. View all expenses")
         print("2. Search by category")
         print("3. Show summary")
-        print("4. Show chart")
-        print("5. Add an expense")
-        print("6. Quit")
+        print("4. Spending by category chart")
+        print("5. Essential vs Non-Essential chart")
+        print("6. Add an expense")
+        print("7. Quit")
 
         # Get the user's choice.
         choice = input("Choose an option: ")
@@ -203,11 +232,19 @@ def menu():
         elif choice == "4":
             show_chart()
         elif choice == "5":
-            add_expense()
+            show_essential_chart()
         elif choice == "6":
+            add_expense()
+        elif choice == "7":
             print("Goodbye.")
         else:
-            print("Invalid option. Please choose from 1 to 6.")
+            print("Invalid option. Please choose from 1 to 7.")
+
+
+# Start the program when executed.
+if __name__ == "__main__":
+    menu()
+
 
 
 # Start the program when executed.
