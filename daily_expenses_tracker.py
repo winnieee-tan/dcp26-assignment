@@ -130,6 +130,7 @@ def show_chart():
     plt.tight_layout()
     plt.show()
 
+
 # Create a pie chart comparing essential and non-essential spending.
 def show_essential_chart():
     # Connect to the database.
@@ -239,12 +240,6 @@ def menu():
             print("Goodbye.")
         else:
             print("Invalid option. Please choose from 1 to 7.")
-
-
-# Start the program when executed.
-if __name__ == "__main__":
-    menu()
-
 
 
 # Start the program when executed.
